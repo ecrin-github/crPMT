@@ -25,6 +25,7 @@ import { PersonModalComponent } from './person-modal/person-modal.component';
 import { PersonListComponent } from './person/person-list/person-list.component';
 import { ProjectListComponent } from './project/project-list/project-list.component';
 import { UpsertProjectComponent } from './project/upsert-project/upsert-project.component';
+import { UpsertPublicationComponent } from './publication/upsert-publication/upsert-publication.component';
 import { UpsertSafetyNotificationComponent } from './safety-notification/upsert-safety-notification/upsert-safety-notification.component';
 import { UpsertStudyCountryComponent } from './study-country/upsert-study-country/upsert-study-country.component';
 import { UpsertStudyCtuComponent } from './study-ctu/upsert-study-ctu/upsert-study-ctu.component';
@@ -37,6 +38,9 @@ import { UpsertVisitComponent } from './visit/upsert-visit/upsert-visit.componen
 import { UpsertCtuAgreementComponent } from './ctu-agreement/upsert-ctu-agreement/upsert-ctu-agreement.component';
 import { UpsertCtuAgreementAmendmentComponent } from './ctu-agreement-amendment/upsert-ctu-agreement-amendment/upsert-ctu-agreement-amendment.component';
 import { AmendmentModalComponent } from './amendment-modal/amendment-modal/amendment-modal.component';
+import { UpsertStudyAgreementComponent } from './study-agreement/upsert-study-agreement/upsert-study-agreement.component';
+import { UpsertStudyAgreementAmendmentComponent } from './study-agreement-amendment/upsert-study-agreement-amendment/upsert-study-agreement-amendment.component';
+
 
 
 @NgModule({
@@ -45,6 +49,7 @@ import { AmendmentModalComponent } from './amendment-modal/amendment-modal/amend
         UpsertStudyComponent,
         ConfirmationWindowComponent,
         UpsertProjectComponent,
+        UpsertPublicationComponent,
         UpsertStudyCtuComponent,
         UpsertCentreComponent,
         UpsertStudyCountryComponent,
@@ -62,6 +67,8 @@ import { AmendmentModalComponent } from './amendment-modal/amendment-modal/amend
         UpsertCtuAgreementComponent,
         UpsertCtuAgreementAmendmentComponent,
         AmendmentModalComponent,
+        UpsertStudyAgreementComponent,
+        UpsertStudyAgreementAmendmentComponent,
     ],
     schemas: [NO_ERRORS_SCHEMA],
     imports: [

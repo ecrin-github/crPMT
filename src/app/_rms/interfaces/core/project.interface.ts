@@ -15,10 +15,11 @@ export interface ProjectInterface {
     // Project funding
     fundingSources: ClassValueInterface[];
     gaNumber: string;
+    privateFundingDetails: string;
     // Clinical study information
     studies: StudyDataInterface[];
-    // TODO
     reportingPeriods: [];
+    publications: any[];
     // Publication information
     publicSummary: string;
     url: string;

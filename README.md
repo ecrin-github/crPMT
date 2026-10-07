@@ -18,9 +18,31 @@ For deployment on server:
 
 ## Changelog
 
+## [0.15.0] - 2026-09-29
+- Added Initial Agreement and Amendments section both at Study and CTU level (Sponsor-ECRIN for Studies and ECRIN-CTU for CTUs)
+
+## [0.14.1] - 2026-05-29
+- Fixed missing CTU contact person name and email
+
+## [0.14.0] - 2026-05-19
+- Added publications at Project level
+
+## [0.13.0] - 2026-05-05
+- Added NC and RAF info fetched from SharePoint at Study level
+
+## [0.12.0] - 2026-04-28
+- N/A checkboxes are now linked between initial regulatory submissions and end of trial notifications who have the same authority name
+
+## [0.11.1] - 2026-04-27
+- Fixed modal windows appearing behind global header
+
+## [0.11.0] - 2026-04-24
+- Added fetching of CTUs directly live from SharePoint
+- Added fetching of CTU SAS verification from SharePoint at Study CTU level
+
 ## [0.10.2] - 2026-03-18
-- Added MSAL events logging to debug #68
-- Attempt to fix #68
+- Added MSAL events logging to debug infinite loading issue
+- Attempt to fix infinite loading
 
 ## [0.10.1] - 2026-03-13
 - Fixed CTU not displaying in CTU list if CTU has no country assigned to it
