@@ -12,7 +12,6 @@ export const environment = {
   appTitle: 'ECRIN Project Management Tool',
   baseUrl: baseUrl,
   baseUrlApi: baseUrl + '/api',  // No trailing slash
-  wsBaseUrl: 'wss://api-crpmtdev.ecrin.org/',
   apiUrl: 'api',
   apiVersion: 'v1'
 };
