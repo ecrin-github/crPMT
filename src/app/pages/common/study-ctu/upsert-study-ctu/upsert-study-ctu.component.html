@@ -38,8 +38,8 @@
                                             <app-breadcrumb-navigation-dropdown-container [data]="sctu.value.study?.studyCountries" [level]=3 [displayLowerLevels]="true"></app-breadcrumb-navigation-dropdown-container>
                                             <a class="flex-shrink-0" [routerLink]="isView ? ['/study-countries', sctu.value.studyCountry?.id, 'view'] : ['/study-countries', sctu.value.studyCountry?.id, 'edit']">{{sctu.value.studyCountry?.country?.name}}</a>
                                             <app-breadcrumb-navigation-dropdown-container [data]="sctu.value.studyCountry?.studyCtus" [level]=4 [displayLowerLevels]="true"></app-breadcrumb-navigation-dropdown-container>
-                                            <div class="min-width-0"><span class="text-truncate d-block">{{sctu.value.ctu?.shortName ?
-                                                    sctu.value.ctu.shortName : sctu.value.ctu.name }}</span></div>
+                                            <div class="min-width-0"><span class="text-truncate d-block">{{sctu.value.ctu ? (sctu.value.ctu?.shortName ?
+                                                    sctu.value.ctu.shortName : sctu.value.ctu.name) : "Select a CTU" }}</span></div>
                                         </div>
                                     </div>
                                     <div class="col-md-2 d-flex justify-content-end">
