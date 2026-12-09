@@ -469,8 +469,7 @@ export class UpsertStudyCtuComponent implements OnInit {
 
     sortCTUEvaluations() {
         this.ctuEvaluations.forEach((evaluations) => {
-            evaluations.sort((a, b) =>
-                (a.Created < b.Created) ? 1 : ((b.Created > a.Created) ? -1 : 0)
+            evaluations.sort((a, b) => (b?.Created ?? '').localeCompare(a?.Created ?? '')
             );
         });
     }
