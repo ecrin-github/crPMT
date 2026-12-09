@@ -18,6 +18,16 @@ For deployment on server:
 
 ## Changelog
 
+## [1.0.2] - 2026-12-09
+- Fix CTU evaluations not displaying the most recent evaluation
+- Fix unresponsive page when clearing CTU selection on Study CTU page
+- Fix project and study lists not displaying flag emojis
+- Fix race condition when loading CTUs on Study and Study CTU pages, that resulted in not display country flag emojis properly
+
+## [1.0.1] - 2026-11-06
+- Improve saving speed
+- Fix dropdowns appearing behind modals
+
 ## [1.0.0] - 2026-11-06
 ### Global
 - Added a confirmation modal on exiting add/edit page with unsaved changes
