@@ -103,11 +103,10 @@ export class UpsertStudyCtuComponent implements OnInit {
             this.countries = countries || [];
 
             // Need countries for CTUs
-            if (this.countries != null && this.ctus?.length == 0) {
+            if (this.countries?.length > 0 && this.ctus?.length == 0) {
                 this.loadCtus();
             }
         });
-        this.loadCtus();
         this.subscribeToServices();
         this.subscribeToPersons();
 
@@ -469,8 +468,7 @@ export class UpsertStudyCtuComponent implements OnInit {
 
     sortCTUEvaluations() {
         this.ctuEvaluations.forEach((evaluations) => {
-            evaluations.sort((a, b) =>
-                (a.Created < b.Created) ? 1 : ((b.Created > a.Created) ? -1 : 0)
+            evaluations.sort((a, b) => (b?.Created ?? '').localeCompare(a?.Created ?? '')
             );
         });
     }

@@ -164,7 +164,7 @@ export class UpsertStudyComponent implements OnInit {
             this.countries = countries;
 
             // Need countries for CTUs
-            if (this.countries != null && this.ctus?.length == 0) {
+            if (this.countries?.length > 0 && this.ctus?.length == 0) {
                 this.loadCtus();
             }
         });
